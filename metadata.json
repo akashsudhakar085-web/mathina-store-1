@@ -1,0 +1,6 @@
+{
+  "name": "MATHINA STORE",
+  "description": "Your Everyday Essentials, All in One Place. Shop Indian groceries, fresh vegetables, grains, spices, and household essentials at Mathina Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

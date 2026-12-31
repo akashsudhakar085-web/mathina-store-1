@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-brand: #16834A;
+  --color-forest-deep: #103B2B;
+  --color-warm-canvas: #F8FAF7;
+  --color-lime-accent: #C8F169;
+  --color-surface-soft: #EFF4ED;
+  --color-surface-card: #FFFFFF;
+  --color-border-hairline: rgba(16, 59, 43, 0.1);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-warm-canvas);
+    color: var(--color-forest-deep);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes riseUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-rise-up {
+  animation: riseUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
